@@ -185,7 +185,7 @@ if __name__ == '__main__':
                     rgbs = np.array([reds, greens, blues])
                     # 提取rPPG信号
                     rppg = normalize_array(POS(rgbs))
-                    filte_rppg = normalize_array(butter_bandpass(rppg, lowcut=0.5, highcut=3.5, fs=60))
+                    filte_rppg = normalize_array(butter_bandpass(rppg, lowcut=0.5, highcut=3.5, fs=30))
 
                     # # plt.plot(rppg[0:300])
                     # plt.plot(filte_rppg[0:300])
