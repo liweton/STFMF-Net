@@ -159,7 +159,7 @@ def butter_bandpass(sig, lowcut=0.5, highcut=2.0, fs=30, order=2):
     return y
 
 
-path = r"F:\old_F\cast-phys\rppg_shengyu"
+path = r"XXX"
 if __name__ == '__main__':
     # 递归遍历目录找到所有的vid_crop.avi文件
     for root, dirs, files in os.walk(path):
@@ -199,7 +199,7 @@ if __name__ == '__main__':
                     })
 
                     # 确保输出目录存在
-                    output_dir = "./cast-phys-chazhi/"
+                    output_dir = "./XXX/"
                     os.makedirs(output_dir, exist_ok=True)
                     
                     # 保存到CSV文件
